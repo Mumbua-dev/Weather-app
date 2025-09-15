@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Forecast</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="weather-app">
+      <h1><i class="fas fa-cloud-sun"></i> Weather Forecast</h1>
+      <div class="search-box">
+        <input type="text" id="cityInput" placeholder="Enter city name...">
+        <button id="searchBtn"><i class="fas fa-search"></i></button>
+      </div>
+      
+      <div class="weather-info" id="weatherInfo">
+        <div class="initial-message">
+          <i class="fas fa-city"></i>
+          <p>Enter a city name to get weather information</p>
+        </div>
+      </div>
+      
+      <div class="forecast" id="forecast">
+        <h2>5-Day Forecast</h2>
+        <div class="forecast-cards" id="forecastCards">
+          <!-- Forecast cards will be inserted here -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
